@@ -102,6 +102,7 @@ Everything else stays the same.
 | `infer.py`  | Loads base + LoRA adapter and generates a response. |
 | `data/train.jsonl` | Tiny sample dataset to demo the pipeline. |
 | `requirements.txt` | Pinned-ish deps that work together. |
+| `notebooks/finetune_llama32_1b_colab.ipynb` | Same flow as a Colab T4 notebook. |
 
 ---
 
