@@ -50,6 +50,12 @@ pip install -r requirements.txt
 
 ## 3. Bring your data
 
+**Read `data/SHAPING.md` first** — it explains when fine-tuning is the right
+tool (vs. RAG), how many examples you actually need, and the most common
+beginner mistakes. `data/synth_template.md` has a prompt for bootstrapping
+synthetic Q&A from your source documents, and `data/your_data_template.jsonl`
+is a starter template you can fill in.
+
 Drop your examples into `data/train.jsonl`, one JSON object per line:
 
 ```json
